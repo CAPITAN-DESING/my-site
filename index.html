@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Investing</title>
+</head>
+<body>
+    <!-- Navbar qismi -->
+     <header>
+        <a href="#" class="logo"><i class='bx  bx-dollar-circle'  ></i> Finessee fx</a>
+        <!-- menu icon -->
+        <div class="bx bx-menu" id="menu-icon"></div>
+        
+        <!-- navbar -->
+        <ul class="navbar">
+            <li><a href="#home" class="home-active">Home</a></li>
+            <li><a href="#page" class="page-active">Our Services</a></li>
+            <li><a href="#about" class="about-active">About</a></li>
+            <li><a href="#result" class="result-active">Result</a></li>
+        </ul>
+        <!-- profil -->
+         <div class="profil">
+            <img src="img/profil.jpg" alt="">
+            <span>Abdumutaliev Jaloldin</span>
+            <i class='bx  bx-caret-down'  ></i> 
+         </div>
+     </header>
+ <!-- home -->
+      <!-- home section with background -->
+<section class="home" id="home">
+  <div class="home-content">
+    <h1>Invest with Confidence</h1>
+    <p>Grow your wealth with smart and secure trading solutions.</p>
+    <a href="#page" class="btn">Get Started</a>
+  </div>
+</section>
+
+<!-- cards section -->
+<section class="cards" id="page">
+  <h2 class="section-title">Our Services</h2>
+  <div class="card-container">
+    <div class="card">
+      <i class='bx bx-line-chart'></i>
+      <h3>Market Analysis</h3>
+      <p>Get daily insights and real-time updates.</p>
+    </div>
+    <div class="card">
+      <i class='bx bx-wallet'></i>
+      <h3>Secure Wallet</h3>
+      <p>Your assets are protected with multi-layer security.</p>
+    </div>
+    <div class="card">
+      <i class='bx bx-bar-chart-alt'></i>
+      <h3>Smart Trading</h3>
+      <p>Automated trading tools to maximize profit.</p>
+    </div>
+  </div>
+</section>
+<!-- ABOUT SECTION -->
+<section class="about" id="about">
+  <h2 class="section-title">About</h2>
+  <div class="about-gallery">
+    <div class="image-box"><img src="img/tr1.jpg" alt="about image 1"></div>
+    <div class="image-box"><img src="img/tr2.webp" alt="about image 2"></div>
+    <div class="image-box"><img src="img/tr3.jpg" alt="about image 3"></div>
+    <div class="image-box"><img src="img/tr4.jpg" alt="about image 4"></div>
+  </div>
+</section>
+
+<!-- RESULT SECTION -->
+<section class="result" id="result">
+  <h2 class="section-title">Results</h2>
+  <div class="result-grid">
+    <!-- Card 1 -->
+    <div class="result-card">
+      <img src="img/profil.jpg" alt="User 1">
+      <div class="info">
+        <h3>Jaloldin A.</h3>
+        <p>Profit: <strong>+$4,200</strong></p>
+        <p>Top Trader of the Month</p>
+      </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="result-card">
+      <img src="img/profil2.jpg" alt="User 2">
+      <div class="info">
+        <h3>Lewis Hamilton</h3>
+        <p>Profit: <strong>+$3,750</strong></p>
+        <p>Crypto Specialist</p>
+      </div>
+    </div>
+    <!-- Card 3 -->
+    <div class="result-card">
+      <img src="img/profil3.jpg" alt="User 3">
+      <div class="info">
+        <h3>Max Verstappen</h3>
+        <p>Profit: <strong>+$5,100</strong></p>
+        <p>Risk Manager</p>
+      </div>
+    </div>
+    <!-- Card 4 -->
+    <div class="result-card">
+      <img src="img/profil4.jpg" alt="User 4">
+      <div class="info">
+        <h3>Bukayo satoshi</h3>
+        <p>Profit: <strong>+$3,300</strong></p>
+        <p>Forex Analyst</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Modal (cart uchun) -->
+<div id="resultModal" class="modal">
+  <div class="modal-content">
+    <span class="close-btn">&times;</span>
+    <img id="modal-img" src="" alt="">
+    <h3 id="modal-name"></h3>
+    <p id="modal-profit"></p>
+    <p id="modal-role"></p>
+  </div>
+</div>
+<!-- //////////////////// -->
+ <section class="map-section">
+  <h2 class="section-title">Location</h2>
+  <div class="map-container">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d192799.77073619832!2d71.47981121333143!3d40.97060950079598!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38bb4c1b2e60eea5%3A0x36ef7252c4c12106!2z0J3QsNC80LDQvdCz0LDQvSwg0J3QsNC80LDQvdCz0LDQvdGB0LrQsNGPINC-0LHQu9Cw0YHRgtGMLCDQo9C30LHQtdC60LjRgdGC0LDQvQ!5e0!3m2!1sru!2s!4v1754025535088!5m2!1sru!2s"
+      width="100%"
+      height="450"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+<!-- ////////////////////////////////////foooter qismi //////////////////-->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Learn & Get Help</h3>
+      <ul>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#support">Support</a></li>
+        <li><a href="#guides">Guides</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Company</h3>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#careers">Careers</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Social</h3>
+      <div class="social-icons">
+        <a href="https://t.me/l7capitan" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+        <a href="https://www.instagram.com/l7.cap1tan?igsh=OWN1MGdxbnZnMzJh" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://youtube.com/@yourusername" target="_blank"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>Phone: +998 94 101 83 00 | &copy; 2025 Your Website. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- /////////////link swipper -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<!-- link js -->
+<script src="main.js"></script>
+</body>
+</html>
